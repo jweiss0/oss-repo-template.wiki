@@ -4,6 +4,8 @@ This week, I finished the project proposal and the team thought of possible game
 ### 3/5/2022
 We finalized the game idea to involve casino games, such as Blackjack, Slots, and Roulette. With a few iterations and team input, I completed the smart contract layout and documented it, which can be found [here](https://github.com/jweiss0/OSS-CryptoCasino/wiki/Documentation#planned-smart-contract-architecture). I also began coding the initial skeletons for these contracts. Lastly, the team began discussing ideas for front end implementation and design. It seems that we may go with the ethers.js library instead of the web3.js library. Work will be continued throughout the next month, with a quick presentation of our project update on 3/15. Progress on the project is going well.
 
-### 3/5/2022
+### 3/12/2022
+**Spring Break**, no work completed.
+
 ### 3/19/2022
 ### ...
