@@ -10,4 +10,7 @@ We finalized the game idea to involve casino games, such as Blackjack, Slots, an
 ### 3/19/2022
 More work has been completed on smart contracts and front end design. More mockups have been completed for the Blackjack game. Although it would be great to complete all three games by the end of the semester (Blackjack, Roulette, and Slots), we reevaluated the pace of our work so far and realized we may complete both the front end and back end only for Blackjack by the time the semester concludes. I would still consider this adequate progress, since many of the team members have never worked with React, Solidity, or both. More tasks have been created to make it easier for the front end team to track their work. It seems that the landing page and a basis for the Blackjack game will be completed over the next few weeks. It also seems that the CasinoGame smart contract (and possibly the Blackjack smart contract) will be complete over the next few weeks as well.
 
+### 3/26/2022
+Work is still being completed on smart contracts and front end implementation. The Blackjack smart contract is almost entirely done. The Casino, CasinoGame, and Chip smart contracts are finished. The goal is to complete the Blackjack smart contract by 4/1. Front end work is still ongoing, but at a bit of a slower rate than anticipated, since most of the front end team doesn't have much experience with React development.
+
 ### ...
