@@ -22,3 +22,6 @@ Marak Squires, developer of _faker.js_ and _colors.js_, followed a very extreme 
 
 ### 4/9/2022
 No new smart contracts have been started. Frontend work is still being continued on Roulette and Blackjack. The main integration between the frontend and the Blackjack smart contract is nearly complete. Most of the work left for Blackjack involves UI improvements. Further work may be completed on the Roulette smart contract if there is time next week.
+
+### 4/16/2022
+The main integration between the frontend and the Blackjack smart contract is almost complete. Work has been started on the Roulette smart contract, and UI improvements are being made to the Roulette frontend work. Documentation and the final presentation, are being worked on as well.
