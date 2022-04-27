@@ -25,3 +25,6 @@ No new smart contracts have been started. Frontend work is still being continued
 
 ### 4/16/2022
 The main integration between the frontend and the Blackjack smart contract is almost complete. Work has been started on the Roulette smart contract, and UI improvements are being made to the Roulette frontend work. Documentation and the final presentation, are being worked on as well.
+
+### 4/23/2022
+The Blackjack smart contract has been completed and the main functions (play round, stand, hit, win, loss) have been integrated with the frontend. This week, I began work on the Roulette smart contract and it is nearly complete. I also worked a bit on UI upgrades for the Blackjack frontend to make the demo more presentable for the final project report.
